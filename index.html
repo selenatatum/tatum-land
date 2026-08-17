@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tatum — The researcher became the research</title>
+<meta name="description" content="Selena Tatum Isles. Neuro-anthropologist. Independent scholar. Podcast host. Writing from the margins since always."/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,300;1,9..144,400;1,9..144,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--indigo:#1B3A5C;--denim:#3B5998;--chambray:#6B87B5;--faded:#8FA7C8;
+--charcoal:#2A2A2A;--body:#4A4844;--sub:#6B665F;
+--khaki:#C5B897;--cream:#E8DCC8;--offwhite:#F5F1E8;
+--gold:#C8A84B;--red:#C04C4C;--redorange:#D4603A;--mauve:#9B7BAA;--leaf:#2D7B4F;--burg:#6C3A4A;--wine:#4D2F37;
+--bg:#F7F3EC;--bg2:#F0EBE0;
+--fd:'Fraunces',Georgia,serif;--fa:'DM Sans',sans-serif;
+}
+body{background:var(--bg);font-family:var(--fd);color:var(--charcoal);font-optical-sizing:auto}
+a{color:inherit;text-decoration:none}
+::selection{background:rgba(27,58,92,0.15)}
+.p{display:none}.p.a{display:block}
+.fi{opacity:0;transform:translateY(16px);transition:opacity 0.7s ease,transform 0.7s ease}
+.fi.v{opacity:1;transform:translateY(0)}
+
+nav{position:sticky;top:0;z-index:100;background:rgba(247,243,236,0.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--cream);padding:0 20px}
+nav .n{max-width:960px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;height:52px}
+nav .lo{background:none;border:none;cursor:pointer;font-family:var(--fd);font-size:1.25rem;font-weight:500;color:var(--indigo);letter-spacing:0.02em}
+nav .lk{display:flex;gap:1.1rem;flex-wrap:nowrap;align-items:center}
+nav .lk button{background:none;border:none;cursor:pointer;font-family:var(--fa);font-size:0.65rem;letter-spacing:0.07em;text-transform:uppercase;color:var(--body);padding:4px 0;border-bottom:2px solid transparent;transition:all 0.3s;font-weight:400;white-space:nowrap}
+nav .lk button:hover{color:var(--indigo)}
+nav .lk button.ac{color:var(--indigo);border-bottom-color:var(--gold)}
+
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:80px 24px 90px;background:var(--bg);position:relative;overflow:hidden}
+.geo-circle-1{position:absolute;top:6%;right:6%;width:clamp(180px,26vw,280px);height:clamp(180px,26vw,280px);border-radius:50%;background:var(--redorange);opacity:0.85;animation:drift1 20s ease-in-out infinite}
+.geo-rect-1{position:absolute;top:22%;right:-2%;width:clamp(120px,18vw,200px);height:clamp(180px,26vw,290px);background:var(--gold);opacity:0.75;transform:rotate(-3deg);animation:drift2 25s ease-in-out infinite}
+.geo-rect-2{position:absolute;top:52%;right:18%;width:clamp(100px,16vw,180px);height:clamp(140px,20vw,240px);background:var(--indigo);opacity:0.7;transform:rotate(4deg);animation:drift3 22s ease-in-out infinite}
+.geo-sq-1{position:absolute;top:12%;left:9%;width:clamp(28px,4vw,44px);height:clamp(28px,4vw,44px);background:var(--burg);opacity:0.7;transform:rotate(14deg);animation:drift5 15s ease-in-out infinite}
+.geo-circle-2{position:absolute;top:45%;left:4%;width:clamp(70px,10vw,120px);height:clamp(70px,10vw,120px);border-radius:50%;background:var(--khaki);opacity:0.55;animation:drift4 18s ease-in-out infinite}
+.geo-circle-4{position:absolute;bottom:32%;left:22%;width:clamp(14px,2vw,22px);height:clamp(14px,2vw,22px);border-radius:50%;background:var(--leaf);opacity:0.6}
+.geo-circle-3{position:absolute;bottom:38%;right:12%;width:clamp(18px,3vw,32px);height:clamp(18px,3vw,32px);border-radius:50%;background:var(--khaki);opacity:0.65}
+.geo-rest-band{position:absolute;bottom:14%;left:0;right:0;height:80px;display:flex;justify-content:center;align-items:center;gap:clamp(20px,4vw,60px);pointer-events:none;z-index:1}
+.geo-rest-band .r1{width:clamp(40px,6vw,70px);height:clamp(40px,6vw,70px);border-radius:50%;background:var(--gold);opacity:0.55}
+.geo-rest-band .r2{width:clamp(50px,7vw,90px);height:clamp(24px,3.5vw,44px);background:var(--redorange);opacity:0.6;transform:rotate(-1deg)}
+.geo-rest-band .r3{width:clamp(30px,4.5vw,54px);height:clamp(30px,4.5vw,54px);background:var(--indigo);opacity:0.55;transform:rotate(6deg)}
+.geo-rest-band .r4{width:clamp(18px,2.5vw,28px);height:clamp(18px,2.5vw,28px);border-radius:50%;background:var(--burg);opacity:0.7}
+@keyframes drift1{0%,100%{transform:translate(0,0)}50%{transform:translate(-8px,12px)}}
+@keyframes drift2{0%,100%{transform:rotate(-3deg) translate(0,0)}50%{transform:rotate(-1deg) translate(6px,-8px)}}
+@keyframes drift3{0%,100%{transform:rotate(4deg) translate(0,0)}50%{transform:rotate(6deg) translate(-6px,10px)}}
+@keyframes drift4{0%,100%{transform:translate(0,0)}50%{transform:translate(10px,-6px)}}
+@keyframes drift5{0%,100%{transform:rotate(14deg)}50%{transform:rotate(20deg) translate(3px,4px)}}
+
+.hero .tg{font-family:var(--fa);font-size:0.7rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--indigo);margin-bottom:2.2rem;position:relative;z-index:2;font-weight:400}
+.hero h1{font-family:var(--fd);font-weight:300;font-size:clamp(2rem,5.2vw,3.4rem);line-height:1.18;color:var(--charcoal);max-width:680px;margin:0 auto 1.6rem;position:relative;z-index:2}
+.hero h1 em{font-style:italic;color:var(--burg);font-weight:300}
+.hero .sb{font-family:var(--fd);font-size:clamp(0.95rem,1.9vw,1.08rem);line-height:1.85;color:var(--body);max-width:500px;margin:0 auto 3rem;position:relative;z-index:2;font-weight:300}
+.hero .ln{width:1px;height:52px;background:linear-gradient(to bottom,var(--gold),transparent);margin:0 auto;position:relative;z-index:2}
+
+.cor{padding:56px 24px 60px;background:var(--bg)}
+.cor .lb{font-family:var(--fa);font-size:0.66rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--indigo);text-align:center;margin-bottom:2.2rem;font-weight:400}
+.cor .gr{max-width:580px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:1.3rem}
+.rc{display:block;width:100%;text-align:left;border:none;border-radius:14px;padding:1.7rem 1.4rem;cursor:pointer;transition:all 0.35s ease}
+.rc:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(27,58,92,0.06)}
+.rc .br{width:24px;height:2px;margin-bottom:0.8rem;opacity:0.8}
+.rc h3{font-family:var(--fd);font-size:1.08rem;font-weight:500;color:var(--charcoal);margin-bottom:0.2rem;line-height:1.25}
+.rc .ct{font-family:var(--fa);font-size:0.58rem;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:0.6rem;font-weight:400}
+.rc p{font-family:var(--fd);font-size:0.8rem;line-height:1.65;color:var(--body);font-weight:300}
+.rc .en{margin-top:0.9rem;font-family:var(--fa);font-size:0.68rem;letter-spacing:0.05em;display:flex;align-items:center;gap:0.3rem;font-weight:400}
+
+.about{padding:64px 24px;background:linear-gradient(175deg,var(--bg2) 0%,var(--bg) 100%);border-top:1px solid var(--cream);position:relative;overflow:hidden}
+.about .geo-accent{position:absolute;bottom:-30px;right:-30px;width:160px;height:160px;border-radius:50%;background:var(--redorange);opacity:0.08}
+.about .geo-accent-2{position:absolute;top:-20px;left:-20px;width:100px;height:100px;background:var(--gold);opacity:0.06;transform:rotate(15deg)}
+.about .inner{max-width:640px;margin:0 auto;text-align:left;position:relative;z-index:2}
+.about .label{font-family:var(--fa);font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--indigo);margin-bottom:1rem;font-weight:400;text-align:center}
+.about h2{font-family:var(--fd);font-size:1.6rem;font-weight:400;color:var(--charcoal);margin-bottom:1.5rem;text-align:center}
+.about .bio{font-family:var(--fd);font-size:0.95rem;line-height:1.95;color:var(--body);font-weight:300}
+.about .bio em{color:var(--burg);font-style:italic}
+
+footer{padding:48px 24px 24px;background:var(--charcoal)}
+footer .connect{max-width:640px;margin:0 auto 2.5rem;text-align:center;padding-bottom:2.5rem;border-bottom:1px solid #3A342E}
+footer .connect h3{font-family:var(--fd);font-size:1.15rem;font-weight:300;color:var(--faded);margin-bottom:0.6rem}
+footer .connect p{font-family:var(--fd);font-size:0.86rem;color:#8A847E;line-height:1.7;font-weight:300;margin-bottom:1rem;max-width:400px;margin-left:auto;margin-right:auto}
+footer .connect a{font-family:var(--fa);font-size:0.9rem;color:var(--faded);text-decoration:none;border-bottom:1px solid rgba(143,167,200,0.3);padding-bottom:2px;font-weight:400}
+footer .connect .note{font-family:var(--fd);font-size:0.76rem;font-style:italic;color:#6A645E;margin-top:1rem;font-weight:300}
+footer .fn{max-width:960px;margin:0 auto;display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:1.3rem}
+footer .bd{font-family:var(--fd);font-size:1.05rem;font-weight:500;color:var(--faded);letter-spacing:0.02em;margin-bottom:0.25rem}
+footer .tl{font-family:var(--fd);font-size:0.72rem;color:#8A847E;line-height:1.6;font-weight:300}
+footer .fl{display:flex;gap:1.3rem;flex-wrap:wrap}
+footer .fl button{background:none;border:none;font-family:var(--fa);font-size:0.62rem;letter-spacing:0.07em;text-transform:uppercase;color:#8A847E;cursor:pointer;transition:color 0.3s;font-weight:400}
+footer .fl button:hover{color:var(--faded)}
+footer .fl a{font-family:var(--fa);font-size:0.62rem;letter-spacing:0.07em;text-transform:uppercase;color:#8A847E;cursor:pointer;transition:color 0.3s;font-weight:400;text-decoration:none}
+footer .fl a:hover{color:var(--faded)}
+footer .bt{max-width:960px;margin:1.3rem auto 0;padding-top:1.3rem;border-top:1px solid #3A342E;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.7rem}
+footer .cp{font-family:var(--fa);font-size:0.6rem;color:#5A544E;letter-spacing:0.05em;font-weight:300}
+footer .sc{display:flex;gap:1rem}
+footer .sc a{font-family:var(--fa);font-size:0.6rem;color:#5A544E;letter-spacing:0.05em;cursor:pointer;font-weight:300;text-decoration:none;transition:color 0.3s}
+footer .sc a:hover{color:var(--faded)}
+
+.ph{padding:100px 24px 44px;position:relative;overflow:hidden}
+.ph .in{max-width:680px;margin:0 auto}
+.ph .tg{font-family:var(--fa);font-size:0.66rem;letter-spacing:0.2em;text-transform:uppercase;margin-bottom:1.1rem;font-weight:400}
+.ph h1{font-family:var(--fd);font-weight:300;font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.2;color:var(--charcoal);margin-bottom:0.65rem}
+.ph .st{font-family:var(--fd);font-size:0.95rem;line-height:1.75;color:var(--body);max-width:540px;font-weight:300}
+.pb{padding:28px 24px 56px;max-width:680px;margin:0 auto}
+.cc{padding:1.6rem 0;border-bottom:1px solid var(--cream);display:block;text-decoration:none;color:inherit;transition:transform 0.3s ease}
+.cc:hover{transform:translateX(4px)}
+.cc .tp{font-family:var(--fa);font-size:0.6rem;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:0.35rem;font-weight:400}
+.cc h3{font-family:var(--fd);font-size:1.08rem;font-weight:500;color:var(--charcoal);margin-bottom:0.5rem;line-height:1.35}
+.cc p{font-family:var(--fd);font-size:0.86rem;line-height:1.7;color:var(--body);margin-bottom:0.65rem;font-weight:300}
+.cc .lnk{font-family:var(--fa);font-size:0.68rem;letter-spacing:0.05em;display:inline-flex;align-items:center;gap:0.3rem;font-weight:400}
+.bq{border-left:3px solid var(--chambray);padding-left:1.4rem;margin-bottom:2.2rem}
+.bq p{font-family:var(--fd);font-size:0.95rem;font-style:italic;line-height:1.8;color:var(--body);font-weight:300}
+.wi{padding:1.6rem 0;border-bottom:1px solid #D5CCBE}
+.wi .pr{font-family:var(--fa);font-size:0.6rem;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:0.3rem;font-weight:400}
+.wi h3{font-family:var(--fd);font-size:1.08rem;font-weight:500;color:var(--charcoal);margin-bottom:0.5rem;line-height:1.35}
+.wi p{font-family:var(--fd);font-size:0.86rem;line-height:1.75;color:var(--body);font-weight:300}
+.wi .sts{font-family:var(--fa);font-size:0.64rem;margin-top:0.5rem;letter-spacing:0.05em;font-weight:400}
+.nb{padding:1.3rem;border-radius:10px;margin-top:2.2rem}
+.nb p{font-family:var(--fd);font-size:0.84rem;font-style:italic;line-height:1.75;color:var(--body);font-weight:300}
+.pbox{border-radius:10px;padding:1.7rem 1.4rem;margin-bottom:2.2rem;border:1px solid var(--cream)}
+.pbox .hd{display:flex;align-items:center;gap:0.8rem;margin-bottom:1rem}
+.pbox .tel-logo{width:44px;height:44px;border-radius:8px}
+.pbox h3{font-family:var(--fd);font-size:1.08rem;font-weight:500;color:var(--charcoal)}
+.pbox .su{font-family:var(--fa);font-size:0.62rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--indigo);font-weight:400}
+.pbox p{font-family:var(--fd);font-size:0.86rem;line-height:1.75;color:var(--body);margin-bottom:1rem;font-weight:300}
+.pbox .listen-btn{display:inline-flex;align-items:center;gap:0.5rem;padding:10px 20px;background:var(--indigo);color:var(--offwhite);border-radius:6px;font-family:var(--fa);font-size:0.75rem;letter-spacing:0.08em;text-transform:uppercase;font-weight:500;text-decoration:none;transition:all 0.3s}
+.pbox .listen-btn:hover{background:var(--denim);transform:translateY(-1px)}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.1rem;margin-bottom:2.2rem}
+.fc{padding:1.4rem;border-radius:10px;background:linear-gradient(135deg,#EDF2E8 0%,#E3ECDA 100%);border-top:3px solid var(--leaf)}
+.fc h3{font-family:var(--fd);font-size:1.02rem;font-weight:500;color:var(--charcoal);margin-bottom:0.5rem}
+.fc p{font-family:var(--fd);font-size:0.82rem;line-height:1.7;color:var(--body);font-weight:300}
+.djh{padding:2.2rem 1.4rem;background:linear-gradient(135deg,#1E1C1A 0%,#2E2824 100%);border-radius:10px;margin-bottom:2.2rem;position:relative;overflow:hidden}
+.djh .gl{position:absolute;top:0;right:0;width:40%;height:100%;background:radial-gradient(ellipse at right,rgba(108,58,74,0.2) 0%,transparent 70%)}
+.djh p{font-family:var(--fd);font-size:0.95rem;line-height:1.85;color:#D0C8BE;position:relative;max-width:500px;font-weight:300}
+.djh p.dm{color:#A8A098;margin-top:0.9rem}
+.djh .tag{font-family:var(--fa);font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:#8A7A72;margin-bottom:1rem;font-weight:400}
+.thl{margin-top:1.8rem}
+.thl h2{font-family:var(--fd);font-size:1.18rem;font-weight:400;color:var(--charcoal);margin-bottom:1rem}
+.tr{display:flex;align-items:center;gap:1rem;padding:0.7rem 0;border-bottom:1px solid var(--cream);flex-wrap:wrap}
+.tr .th{font-family:var(--fd);font-size:0.86rem;color:var(--burg);font-style:italic;min-width:160px;font-weight:400}
+.tr .ar{color:var(--gold);font-size:0.72rem}
+.tr .nw{font-family:var(--fd);font-size:0.86rem;color:var(--body);font-weight:300}
+
+@media(max-width:520px){
+  .cor .gr{gap:1rem}
+  .rc{padding:1.3rem 1rem}
+  .rc h3{font-size:0.96rem}
+  .rc p{font-size:0.74rem}
+  nav{padding:0 14px}
+  nav .n{height:48px}
+  nav .lo{font-size:1.1rem}
+  nav .lk{gap:0.6rem}
+  nav .lk button{font-size:0.56rem;letter-spacing:0.05em}
+  .hero .geo-rect-2{right:12%;top:56%}
+  .hero .geo-circle-2{top:52%;left:2%}
+  .geo-rest-band{gap:16px;bottom:16%}
+  .about{padding:48px 20px}
+  .about .bio{font-size:0.9rem;line-height:1.85}
+}
+</style>
+</head>
+<body>
+<nav>
+<div class="n">
+<button class="lo" onclick="go('home')">Tatum</button>
+<div class="lk">
+<button id="nv-empathylab" onclick="go('empathylab')">Empathy Lab</button>
+<button id="nv-margins" onclick="go('margins')">Margins</button>
+<button id="nv-corporate" onclick="go('corporate')">Corporate</button>
+<button id="nv-dj" onclick="go('dj')">Seriousblack</button>
+</div>
+</div>
+</nav>
+
+<div id="pg-home" class="p a">
+<div class="hero">
+<div class="geo-circle-1 fi"></div>
+<div class="geo-rect-1 fi"></div>
+<div class="geo-rect-2 fi"></div>
+<div class="geo-sq-1 fi"></div>
+<div class="geo-circle-2 fi"></div>
+<div class="geo-circle-3 fi"></div>
+<div class="geo-circle-4 fi"></div>
+<p class="tg fi">Scholar · Practitioner · Voice</p>
+<h1 class="fi">The researcher became<br><em>the research.</em></h1>
+<p class="sb fi">Neuro-anthropologist. Independent scholar. Podcast host.<br>Writing from the margins since always.</p>
+<div class="ln fi"></div>
+<div class="geo-rest-band fi">
+<div class="r1"></div><div class="r2"></div><div class="r3"></div><div class="r4"></div>
+</div>
+</div>
+<div class="cor">
+<p class="lb fi">Enter a room</p>
+<div class="gr">
+<button class="rc fi" style="background:linear-gradient(135deg,#E6ECF4 0%,#DAE2F0 100%)" onclick="go('empathylab')">
+<div class="br" style="background:var(--indigo)"></div>
+<h3>The Empathy Lab</h3>
+<div class="ct" style="color:var(--indigo)">Podcast · Field Notes</div>
+<p>Where pop culture meets anthropology meets embodiment. The room everyone is invited into.</p>
+<div class="en" style="color:var(--indigo)">Enter →</div>
+</button>
+<button class="rc fi" style="background:linear-gradient(135deg,#EBE7F0 0%,#E0DAF0 100%)" onclick="go('margins')">
+<div class="br" style="background:var(--mauve)"></div>
+<h3>The Margins</h3>
+<div class="ct" style="color:var(--mauve)">Independent Scholarship</div>
+<p>Three decades of intellectual lineage. The Kleshas. Inherited rage. The deep root.</p>
+<div class="en" style="color:var(--mauve)">Enter →</div>
+</button>
+<button class="rc fi" style="background:linear-gradient(135deg,#EAF0E6 0%,#DEEAD8 100%)" onclick="go('corporate')">
+<div class="br" style="background:var(--leaf)"></div>
+<h3>Corporate Junkies</h3>
+<div class="ct" style="color:var(--leaf)">The Workshop</div>
+<p>Behavioral architecture that scaled across business units. Not standard consulting.</p>
+<div class="en" style="color:var(--leaf)">Enter →</div>
+</button>
+<button class="rc fi" style="background:linear-gradient(135deg,#EEE6E4 0%,#E8DEDA 100%)" onclick="go('dj')">
+<div class="br" style="background:var(--burg)"></div>
+<h3>DJ Seriousblack</h3>
+<div class="ct" style="color:var(--burg)">The Archive</div>
+<p>Design school to graffiti walls to the turntable. The root system. It was always there.</p>
+<div class="en" style="color:var(--burg)">Enter →</div>
+</button>
+</div>
+</div>
+<div class="about">
+<div class="geo-accent"></div>
+<div class="geo-accent-2"></div>
+<div class="inner fi">
+<div class="label">The lineage</div>
+<h2>Selena Tatum Isles</h2>
+<p class="bio">From Trinidad, where Spanish, French Creole, Indigenous, Indian, Black, and Venezuelan bloodlines meet in one body. Born 1979. Trained in design at the New School before the graffiti walls felt more honest than the classroom. Wrote <em>ACHE79</em> on whatever held still long enough — because she ached for things she couldn't yet name. DJ Pebbles first, then reborn as DJ Seriousblack after her time in Thailand, raised on her father's vinyl and the culture that held four elements at once. Studied at Concordia and the Université de Paris. Two post-graduate bodies of work — one on punk and hip hop as inherited rage, one on yoga and colonial extraction. Now an independent scholar working on the Kleshas: why we act against our own flourishing. Neuro-anthropologist. Quality analyst who builds behavioral architecture for the humans inside the system. Grief doula. Master yoga teacher. Podcast host. Former Lolë ambassador. The researcher who became the research.</p>
+</div>
+</div>
+</div>
+
+<div id="pg-empathylab" class="p">
+<div class="ph" style="background:linear-gradient(175deg,var(--bg) 0%,#E2E9F2 50%,#DAE2F0 100%)">
+<div class="in">
+<div class="tg fi" style="color:var(--indigo)">The Living Room</div>
+<h1 class="fi">The Empathy Lab</h1>
+<p class="st fi">Where pop culture meets anthropology meets embodiment. The podcast, the field notes, the thinking-out-loud. This is the room everyone is invited into.</p>
+</div>
+</div>
+<div class="pb">
+<div class="pbox fi" style="background:linear-gradient(135deg,#ECF0F5 0%,#E2E9F2 100%)">
+<div class="hd"><img class="tel-logo" src="data:image/png;base64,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" alt="The Empathy Lab"/><div><h3>The Empathy Lab Podcast</h3><div class="su">The Klesha Diagnostic · Season Two</div></div></div>
+<p>Long-form conversations at the intersection of culture, embodiment, and what it means to be human right now. Every episode is a DJ set — sequenced with intention, mixed with care, built to move something in you.</p>
+<a class="listen-btn" href="https://podcasts.apple.com/us/podcast/the-empathy-lab/id1877382256" target="_blank" rel="noopener">Listen on Apple Podcasts →</a>
+</div>
+<h2 class="fi" style="font-family:var(--fd);font-size:1.25rem;font-weight:300;font-style:italic;color:var(--charcoal);margin-bottom:0.25rem">Field Notes</h2>
+<p class="fi" style="font-family:var(--fd);font-size:0.8rem;color:var(--sub);margin-bottom:1.5rem;font-weight:300">Writing from the margins since always.</p>
+
+<a class="cc fi" href="https://selenatatumisles.substack.com/p/what-if-your-biggest-argument-is" target="_blank" rel="noopener">
+<div class="tp" style="color:var(--indigo)">Substack · Field Note</div>
+<h3>What If Your Biggest Argument Is</h3>
+<p>Read on Substack →</p>
+</a>
+
+<a class="cc fi" href="https://selenatatumisles.substack.com/p/field-report-the-structural-failure" target="_blank" rel="noopener">
+<div class="tp" style="color:var(--indigo)">Substack · Field Report</div>
+<h3>The Structural Failure</h3>
+<p>Read on Substack →</p>
+</a>
+
+<a class="cc fi" href="https://selenatatumisles.substack.com/p/el-dolor-que-aprieta" target="_blank" rel="noopener">
+<div class="tp" style="color:var(--indigo)">Substack · Field Note</div>
+<h3>El Dolor Que Aprieta</h3>
+<p>Read on Substack →</p>
+</a>
+
+<a class="cc fi" href="https://selenatatumisles.substack.com/p/find-yourself-on-the-map" target="_blank" rel="noopener">
+<div class="tp" style="color:var(--indigo)">Substack · Field Note</div>
+<h3>Find Yourself on the Map</h3>
+<p>Read on Substack →</p>
+</a>
+
+<a class="cc fi" href="https://selenatatumisles.substack.com/p/the-empathy-lab-quarterly-zine" target="_blank" rel="noopener">
+<div class="tp" style="color:var(--indigo)">Substack · Quarterly Zine</div>
+<h3>The Empathy Lab Quarterly Zine</h3>
+<p>Read on Substack →</p>
+</a>
+
+<div style="margin-top:2rem;text-align:center" class="fi">
+<a href="https://selenatatumisles.substack.com/" target="_blank" rel="noopener" style="font-family:var(--fa);font-size:0.8rem;color:var(--indigo);text-decoration:none;border-bottom:1px solid rgba(27,58,92,0.3);padding-bottom:2px;letter-spacing:0.05em">Read everything on Substack →</a>
+</div>
+</div>
+</div>
+
+<div id="pg-margins" class="p">
+<div class="ph" style="background:linear-gradient(175deg,var(--bg) 0%,#EBE7F0 40%,#E0DAF0 100%)">
+<div class="in">
+<div class="tg fi" style="color:var(--mauve)">The Study</div>
+<h1 class="fi">The Margins</h1>
+<p class="st fi">Three decades of independent scholarship. Not content — research. Not performance — presence. Someone who walks in here is staying a while.</p>
+</div>
+</div>
+<div class="pb">
+<div class="bq fi" style="border-left-color:var(--mauve)"><p>"I write from the margins. I move into the center and back out to the margin very easily. Like a yantra — the bindu is the center point, and everything originates out of that."</p></div>
+<h2 class="fi" style="font-family:var(--fd);font-size:1.18rem;font-weight:400;color:var(--charcoal);margin-bottom:1.3rem">The intellectual lineage</h2>
+<div class="wi fi"><div class="pr" style="color:var(--mauve)">The Current Work</div><h3>The Kleshas: Why We Act Against Our Own Flourishing</h3><p>An independent scholarly examination of yoga's framework for understanding self-sabotage — the Kleshas — with The Empathy Lab serving as its living laboratory. Neuro-anthropology meets ancient wisdom meets the daily practice of paying attention.</p><div class="sts" style="color:var(--mauve)">In development · The Empathy Lab as living lab</div></div>
+<div class="wi fi"><div class="pr" style="color:var(--mauve)">Post-Graduate Research</div><h3>Punk & Hip Hop as Inherited Rage</h3><p>An examination of punk and hip hop culture as expressions of intergenerational trauma — the rage that gets passed down in the body before anyone gives it language.</p></div>
+<div class="wi fi"><div class="pr" style="color:var(--mauve)">Post-Graduate Research</div><h3>Yoga, Empire & Colonial Extraction</h3><p>How the industry extracted yoga from its cultural and philosophical roots, turning a liberation practice into a consumer product. The colonial pattern, alive and well on a mat.</p></div>
+<div class="nb fi" style="background:linear-gradient(135deg,#EEE9F2 0%,#E6E0F0 100%)"><p>This room grows over time — like a garden that fruits in its own season. As the Kleshas work develops, it will live here: published, self-directed, and free from institutional gatekeeping.</p></div>
+</div>
+</div>
+
+<div id="pg-corporate" class="p">
+<div class="ph" style="background:linear-gradient(175deg,var(--bg) 0%,#EAF0E6 40%,#DEEAD8 100%)">
+<div class="in">
+<div class="tg fi" style="color:var(--leaf)">The Workshop</div>
+<h1 class="fi">Corporate Junkies</h1>
+<p class="st fi">Behavioral architecture that works. Built from neuro-anthropology, tested in the field, scaled across business units. This isn't standard corporate consulting.</p>
+</div>
+</div>
+<div class="pb">
+<div class="fg fi">
+<div class="fc"><h3>Embodied Practice Framework</h3><p>A behavioral quality framework grounded in neuro-anthropology. Defines the architecture of high-performance communication — not a checklist, a living system.</p></div>
+<div class="fc"><h3>Support Labs</h3><p>The coaching and correction framework that operationalizes the practice. Where theory meets the floor and the floor meets measurable change.</p></div>
+</div>
+<div class="bq fi" style="border-left-color:var(--leaf)"><p>Presented at national operational leadership conferences. Scaled across multiple business units. Built by someone who does the work every day — not someone who theorizes about it from the outside.</p></div>
+<h2 class="fi" style="font-family:var(--fd);font-size:1.12rem;font-weight:300;font-style:italic;color:var(--charcoal);margin-bottom:1rem">The Inefficiency Tax series</h2>
+
+<a class="cc fi" href="https://www.linkedin.com/pulse/inefficiency-tax-field-notes-part-24-movement-five-isles-brochu-vnive/" target="_blank" rel="noopener">
+<div class="tp" style="color:var(--leaf)">LinkedIn · Field Notes Part 24</div>
+<h3>The Inefficiency Tax — Movement Five</h3>
+<p>Read on LinkedIn →</p>
+</a>
+
+<a class="cc fi" href="https://www.linkedin.com/pulse/inefficiency-tax-field-notes-part-23-movement-four-isles-brochu-9brxe/" target="_blank" rel="noopener">
+<div class="tp" style="color:var(--leaf)">LinkedIn · Field Notes Part 23</div>
+<h3>The Inefficiency Tax — Movement Four</h3>
+<p>Read on LinkedIn →</p>
+</a>
+
+<a class="cc fi" href="https://www.linkedin.com/posts/selena-tatum-isles-brochu-689b6617_organizationalarchitecture-futureofwork-inefficiencytax-ugcPost-7444126931660275712-Cl0w/" target="_blank" rel="noopener">
+<div class="tp" style="color:var(--leaf)">LinkedIn · Post</div>
+<h3>Organizational Architecture & The Future of Work</h3>
+<p>Read on LinkedIn →</p>
+</a>
+
+<div style="margin-top:2rem;text-align:center" class="fi">
+<a href="https://www.linkedin.com/in/selena-tatum-isles-brochu-689b6617" target="_blank" rel="noopener" style="font-family:var(--fa);font-size:0.8rem;color:var(--leaf);text-decoration:none;border-bottom:1px solid rgba(45,123,79,0.3);padding-bottom:2px;letter-spacing:0.05em">Follow on LinkedIn →</a>
+</div>
+</div>
+</div>
+
+<div id="pg-dj" class="p">
+<div class="ph" style="background:linear-gradient(175deg,var(--bg) 0%,#EEE6E4 40%,#E8DEDA 100%)">
+<div class="in">
+<div class="tg fi" style="color:var(--burg)">The Archive</div>
+<h1 class="fi">DJ <em style="font-style:italic;color:var(--burg)">Seriousblack</em></h1>
+<p class="st fi">The origin story. Not nostalgia — living archaeology. The root system that fed everything that came after.</p>
+</div>
+</div>
+<div class="pb">
+<div class="djh fi">
+<div class="gl"></div>
+<p class="tag">The full root system</p>
+<p>Before the scholarship, before the frameworks, before the podcast — there was the design school she left for the walls. The tag <em style="color:var(--gold);font-style:italic">ACHE79</em>, written on whatever held still long enough, because she ached for things she couldn't yet name. The vinyl crates her father kept. The turntable at sixteen. The room full of people waiting to be read.</p>
+<p class="dm">First she was DJ Pebbles. Then Thailand rebuilt her — the monks marked her chest with a seal, and she came back as DJ Seriousblack. Graffiti and DJing ran parallel the whole time, two elements of the same culture, both forms of pattern recognition on different surfaces. She taught graffiti to children and studied its cultural anthropology. Nothing was ever separate. Everything came from the same root.</p>
+</div>
+<div class="thl fi">
+<h2>The throughline</h2>
+<div class="tr"><span class="th">Design school walls</span><span class="ar">→</span><span class="nw">The classroom felt less honest than the street</span></div>
+<div class="tr"><span class="th">Graffiti tag: ACHE79</span><span class="ar">→</span><span class="nw">Writing from the margins since always</span></div>
+<div class="tr"><span class="th">Reading the room</span><span class="ar">→</span><span class="nw">Neuro-anthropological assessment</span></div>
+<div class="tr"><span class="th">Crate digging</span><span class="ar">→</span><span class="nw">Research methodology</span></div>
+<div class="tr"><span class="th">Sequencing a set</span><span class="ar">→</span><span class="nw">Curriculum architecture</span></div>
+<div class="tr"><span class="th">Teaching kids the culture</span><span class="ar">→</span><span class="nw">Behavioral coaching at scale</span></div>
+<div class="tr"><span class="th">Holding the dance floor</span><span class="ar">→</span><span class="nw">Holding space for transformation</span></div>
+<div class="tr"><span class="th">The culture of the mix</span><span class="ar">→</span><span class="nw">The fractal principle in practice</span></div>
+</div>
+<div class="nb fi" style="background:linear-gradient(135deg,#F0E8E4 0%,#EAE0DC 100%);margin-top:2.2rem"><p>The DJ didn't disappear. She just changed venues — picked up new instruments, found new rooms to hold. The graffiti didn't stop either. It just moved to different walls. Listen to the podcast and you'll hear all of them. The same ear. The same instinct. The same love for the culture that holds us.</p></div>
+</div>
+</div>
+
+<footer>
+<div class="connect">
+<h3>Start a conversation</h3>
+<p>For speaking, collaborations, consulting, or just a good conversation. No services menu. No pricing tiers. Just a door.</p>
+<a href="mailto:hellotatum@tatum.land">hellotatum@tatum.land</a>
+<p class="note">No funnels. No auto-responders. A human reads this.</p>
+</div>
+<div class="fn">
+<div><div class="bd">Tatum</div><div class="tl">Scholar · Practitioner · Voice<br>Writing from the margins since always.</div></div>
+<div class="fl">
+<button onclick="go('empathylab')">The Empathy Lab</button>
+<button onclick="go('margins')">The Margins</button>
+<button onclick="go('corporate')">Corporate Junkies</button>
+<button onclick="go('dj')">DJ Seriousblack</button>
+</div>
+</div>
+<div class="bt">
+<span class="cp">© 2026 Selena Tatum Isles · tatum.land</span>
+<div class="sc">
+<a href="https://selenatatumisles.substack.com/" target="_blank" rel="noopener">Substack</a>
+<a href="https://www.linkedin.com/in/selena-tatum-isles-brochu-689b6617" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://podcasts.apple.com/us/podcast/the-empathy-lab/id1877382256" target="_blank" rel="noopener">Podcast</a>
+</div>
+</div>
+</footer>
+
+<script>
+function go(id){
+document.querySelectorAll('.p').forEach(function(p){p.classList.remove('a')});
+document.getElementById('pg-'+id).classList.add('a');
+document.querySelectorAll('nav .lk button').forEach(function(b){b.classList.remove('ac')});
+var nb=document.getElementById('nv-'+id);
+if(nb)nb.classList.add('ac');
+window.scrollTo({top:0,behavior:'smooth'});
+setTimeout(function(){
+document.querySelectorAll('#pg-'+id+' .fi').forEach(function(el,i){
+setTimeout(function(){el.classList.add('v')},i*100);
+});
+},100);
+}
+setTimeout(function(){
+document.querySelectorAll('#pg-home .fi').forEach(function(el,i){
+setTimeout(function(){el.classList.add('v')},i*130);
+});
+},200);
+</script>
+</body>
+</html>
