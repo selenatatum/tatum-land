@@ -125,6 +125,20 @@ footer .sc a:hover{color:var(--faded)}
 .pbox p{font-family:var(--fd);font-size:0.86rem;line-height:1.75;color:var(--body);margin-bottom:1rem;font-weight:300}
 .pbox .listen-btn{display:inline-flex;align-items:center;gap:0.5rem;padding:10px 20px;background:var(--indigo);color:var(--offwhite);border-radius:6px;font-family:var(--fa);font-size:0.75rem;letter-spacing:0.08em;text-transform:uppercase;font-weight:500;text-decoration:none;transition:all 0.3s}
 .pbox .listen-btn:hover{background:var(--denim);transform:translateY(-1px)}
+
+.teaching-lab{margin:2.8rem 0 1.5rem;padding:2rem 1.6rem;background:linear-gradient(135deg,#F5EEF0 0%,#EFE4E7 100%);border-radius:12px;border:1px solid var(--cream);position:relative;overflow:hidden}
+.teaching-lab .tl-accent{position:absolute;top:-15px;right:-15px;width:80px;height:80px;border-radius:50%;background:var(--burg);opacity:0.08}
+.teaching-lab .tl-accent-2{position:absolute;bottom:-20px;left:-10px;width:60px;height:60px;background:var(--gold);opacity:0.1;transform:rotate(20deg)}
+.teaching-lab .tl-label{font-family:var(--fa);font-size:0.62rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--burg);margin-bottom:0.4rem;font-weight:400;position:relative;z-index:1}
+.teaching-lab .tl-title{font-family:var(--fd);font-size:1.35rem;font-weight:400;color:var(--charcoal);margin-bottom:1.5rem;line-height:1.25;position:relative;z-index:1}
+.teaching-lab .tl-title em{font-style:italic;color:var(--burg)}
+.tl-offering{padding:1.2rem 0;border-top:1px solid rgba(108,58,74,0.15);position:relative;z-index:1}
+.tl-offering:first-of-type{border-top:none;padding-top:0.3rem}
+.tl-offering h4{font-family:var(--fd);font-size:1rem;font-weight:500;color:var(--charcoal);margin-bottom:0.5rem;line-height:1.3}
+.tl-offering p{font-family:var(--fd);font-size:0.85rem;line-height:1.7;color:var(--body);font-weight:300;margin-bottom:0.7rem}
+.tl-offering .tl-cta{font-family:var(--fa);font-size:0.7rem;letter-spacing:0.05em;color:var(--burg);text-decoration:none;border-bottom:1px solid rgba(108,58,74,0.3);padding-bottom:2px;font-weight:400;font-style:italic;display:inline-block}
+.tl-offering .tl-cta:hover{border-bottom-color:var(--burg)}
+
 .fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.1rem;margin-bottom:2.2rem}
 .fc{padding:1.4rem;border-radius:10px;background:linear-gradient(135deg,#EDF2E8 0%,#E3ECDA 100%);border-top:3px solid var(--leaf)}
 .fc h3{font-family:var(--fd);font-size:1.02rem;font-weight:500;color:var(--charcoal);margin-bottom:0.5rem}
@@ -156,6 +170,8 @@ footer .sc a:hover{color:var(--faded)}
   .geo-rest-band{gap:16px;bottom:16%}
   .about{padding:48px 20px}
   .about .bio{font-size:0.9rem;line-height:1.85}
+  .teaching-lab{padding:1.6rem 1.2rem}
+  .teaching-lab .tl-title{font-size:1.2rem}
 }
 </style>
 </head>
@@ -228,7 +244,7 @@ footer .sc a:hover{color:var(--faded)}
 <div class="inner fi">
 <div class="label">The lineage</div>
 <h2>Selena Tatum Isles</h2>
-<p class="bio">From Trinidad, where Spanish, French Creole, Indigenous, Indian, Black, and Venezuelan bloodlines meet in one body. Born 1979. Trained in design at the New School before the graffiti walls felt more honest than the classroom. Wrote <em>ACHE79</em> on whatever held still long enough — because she ached for things she couldn't yet name. DJ Pebbles first, then reborn as DJ Seriousblack after her time in Thailand, raised on her father's vinyl and the culture that held four elements at once. Studied at Concordia and the Université de Paris. Two post-graduate bodies of work — one on punk and hip hop as inherited rage, one on yoga and colonial extraction. Now an independent scholar working on the Kleshas: why we act against our own flourishing. Neuro-anthropologist. Quality analyst who builds behavioral architecture for the humans inside the system. Grief doula. Master yoga teacher. Podcast host. Former Lolë ambassador. The researcher who became the research.</p>
+<p class="bio">Trinidadian. Born 1979. Raised on her father's vinyl and the culture that held four elements at once. Trained in design at the Academy of Design in Montreal, then the New School — before the graffiti walls felt more honest than the classroom. Wrote <em>ACHE79</em> on whatever held still long enough — because she ached for things she couldn't yet name. DJ Pebbles first, then reborn as DJ Seriousblack after her time in Thailand. Later held a dual scholarship at Concordia and the Université de Paris. Two post-graduate bodies of work — one on punk and hip hop as inherited rage, one on yoga and colonial extraction. Now an independent scholar working on the Kleshas: why we act against our own flourishing. A writer in the tradition of essay and imaginative work — Field Notes on Substack, and Future Paradise, a novella in edit. Neuro-anthropologist. Quality analyst who builds behavioral architecture for the humans inside the system. Grief doula. Tantric Sadhaka. Podcast host. Former Lolë ambassador. The researcher who became the research.</p>
 </div>
 </div>
 </div>
@@ -247,6 +263,32 @@ footer .sc a:hover{color:var(--faded)}
 <p>Long-form conversations at the intersection of culture, embodiment, and what it means to be human right now. Every episode is a DJ set — sequenced with intention, mixed with care, built to move something in you.</p>
 <a class="listen-btn" href="https://podcasts.apple.com/us/podcast/the-empathy-lab/id1877382256" target="_blank" rel="noopener">Listen on Apple Podcasts →</a>
 </div>
+
+<div class="teaching-lab fi">
+<div class="tl-accent"></div>
+<div class="tl-accent-2"></div>
+<div class="tl-label">The Teaching Lab</div>
+<div class="tl-title">Where practice becomes <em>practice.</em></div>
+
+<div class="tl-offering">
+<h4>AI for Around the Way Girls Who Use ChatGPT</h4>
+<p>A live, non-code cohort for women who fuck around with AI and suspect there's more. Small groups. No performance. Empowered, not extracted. Online and in person at Buff Beauty.</p>
+<a class="tl-cta" href="https://selenatatumisles.substack.com/" target="_blank" rel="noopener">New cohorts starting fall 2026 — subscribe on Substack to be notified →</a>
+</div>
+
+<div class="tl-offering">
+<h4>The Exhaustion That Rest Won't Fix</h4>
+<p>A somatic diagnostic for the exhaustion that no amount of sleep will resolve — because the source is structural, not personal. Two questions to distinguish productive friction (the task is hard) from structural friction (the room is wrong). Grounded in doctoral research on organizational communication and refined through The Empathy Lab.</p>
+<span class="tl-cta">Workshop with Ness Labs · October 27, 2026 · 11am EST — link to come</span>
+</div>
+
+<div class="tl-offering">
+<h4>Grief Cafés on the New & Full Moon</h4>
+<p>Held with Amanda through Tend. Each new moon, each full moon. Online, international, a room to sit in together.</p>
+<a class="tl-cta" href="https://tend-collective.circle.so/c/grief-circles" target="_blank" rel="noopener">Next café: October 10, 2026 — join through Tend →</a>
+</div>
+</div>
+
 <h2 class="fi" style="font-family:var(--fd);font-size:1.25rem;font-weight:300;font-style:italic;color:var(--charcoal);margin-bottom:0.25rem">Field Notes</h2>
 <p class="fi" style="font-family:var(--fd);font-size:0.8rem;color:var(--sub);margin-bottom:1.5rem;font-weight:300">Writing from the margins since always.</p>
 
